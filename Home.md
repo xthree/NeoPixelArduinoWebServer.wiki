@@ -2,7 +2,7 @@ NeoPixelArduinoWebServer is the server portion of a project to allow a user to c
 
 You can provide your own client so long as it sends a JSON string to the Arduino in the following format:
 
-{"color": [red,green,blue,brightness]}
+{"color": [red,green,blue,brightness]}<br>
 ie. {"color": [255,0,0,255]}
 
 **Requirements**
